@@ -1,0 +1,9 @@
+/my_task_app/.dart_tool/
+/my_task_app/.idea/
+/my_task_app/android/
+/my_task_app/ios/
+/my_task_app/linux/
+/my_task_app/macos/
+/my_task_app/web/
+/my_task_app/windows/
+/my_task_app/build/
